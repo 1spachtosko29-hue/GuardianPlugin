@@ -1,0 +1,11 @@
+{
+  "name": "GuardianPlugin",
+  "author": "Vlastny",
+  "version": "1.0.0",
+  "minVersion": "1.132.0",
+  "supportedVersion": "1.132.6",
+  "basePackage": "com.vlastny.guardian",
+  "features": [
+    "com.vlastny.guardian.GuardianLootModule"
+  ]
+}
