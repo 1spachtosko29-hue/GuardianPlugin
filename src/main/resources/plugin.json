@@ -5,6 +5,11 @@
   "minVersion": "1.132.0",
   "supportedVersion": "1.132.6",
   "basePackage": "com.vlastny.guardian",
+  "update": "https://githubusercontent.com",
+  "download": "https://github.com",
+  "dependencies": [
+    "SharedPlugin"
+  ],
   "features": [
     "com.vlastny.guardian.GuardianLootModule"
   ]
